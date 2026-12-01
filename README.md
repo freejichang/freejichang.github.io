@@ -1,4 +1,4 @@
-# 免费机场 | 11月22日22.7M/S|免费VPN/V2ray节点/Shadowrocket节点/Singbox节点/Clash节点/SSR节点免费节点链接地址  更新时间 2026-11-22 07:57:53
+# 免费机场 | 12月1日20.8M/S|免费VPN/Singbox节点/V2ray节点/SSR节点/Shadowrocket节点/Clash节点免费节点链接地址  更新时间 2026-12-01 10:48:10
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://freejichang.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://freejichang.github.io/uploads/2026/11/0-20261122.yaml
-- https://freejichang.github.io/uploads/2026/11/1-20261122.yaml
-- https://freejichang.github.io/uploads/2026/11/2-20261122.yaml
-- https://freejichang.github.io/uploads/2026/11/3-20261122.yaml
-- https://freejichang.github.io/uploads/2026/11/4-20261122.yaml
+- https://freejichang.github.io/uploads/2026/12/0-20261201.yaml
+- https://freejichang.github.io/uploads/2026/12/1-20261201.yaml
+- https://freejichang.github.io/uploads/2026/12/2-20261201.yaml
+- https://freejichang.github.io/uploads/2026/12/3-20261201.yaml
+- https://freejichang.github.io/uploads/2026/12/4-20261201.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://freejichang.github.io/uploads/2026/11/0-20261122.txt
-- https://freejichang.github.io/uploads/2026/11/1-20261122.txt
-- https://freejichang.github.io/uploads/2026/11/2-20261122.txt
-- https://freejichang.github.io/uploads/2026/11/3-20261122.txt
-- https://freejichang.github.io/uploads/2026/11/4-20261122.txt
+- https://freejichang.github.io/uploads/2026/12/0-20261201.txt
+- https://freejichang.github.io/uploads/2026/12/1-20261201.txt
+- https://freejichang.github.io/uploads/2026/12/2-20261201.txt
+- https://freejichang.github.io/uploads/2026/12/3-20261201.txt
+- https://freejichang.github.io/uploads/2026/12/4-20261201.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://freejichang.github.io/uploads/2026/11/20261122.json
+- https://freejichang.github.io/uploads/2026/12/20261201.json
 
 ## 更多Clash节点订阅 ：
 
